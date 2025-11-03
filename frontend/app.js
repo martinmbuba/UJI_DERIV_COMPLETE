@@ -1,7 +1,7 @@
 
 // frontend app.js - polls backend for live-status and controls auto-trade toggles
 const MARKETS = ['R_50','R_75','R_100'];
-const API_BASE = ''; // use relative path (backend serves frontend)
+const API_BASE = 'https://uji-deriv-complete.onrender.com'; // use production backend URL
 
 const mainMarkets = document.getElementById('markets');
 const logContent = document.getElementById('log-content');
